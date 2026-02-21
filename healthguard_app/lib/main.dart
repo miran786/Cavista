@@ -54,7 +54,8 @@ class _DashboardPageState extends State<DashboardPage> {
       _vitals = vitals;
       _isLoading = false;
       if (vitals == null) {
-        _syncStatus = 'Failed to fetch or permissions denied.';
+        // The exception caught in the service suggests Health Connect might not be installed.
+        _syncStatus = 'Please install Health Connect and grant permissions.';
       }
     });
   }
@@ -72,6 +73,22 @@ class _DashboardPageState extends State<DashboardPage> {
     setState(() {
       _isLoading = false;
       _syncStatus = success ? 'Synced successfully!' : 'Sync failed.';
+    });
+  }
+
+  Future<void> _writeMockData() async {
+    setState(() {
+      _isLoading = true;
+      _syncStatus = 'Writing mock data...';
+    });
+
+    final success = await _healthService.writeMockData();
+
+    setState(() {
+      _isLoading = false;
+      _syncStatus = success
+          ? 'Mock data injected into Health Connect!'
+          : 'Failed to inject mock data.';
     });
   }
 
@@ -137,6 +154,30 @@ class _DashboardPageState extends State<DashboardPage> {
                     Icons.bedtime,
                     Colors.purple,
                   ),
+                  _buildVitalCard(
+                    'Steps',
+                    _vitals!.steps.isNotEmpty
+                        ? '${_vitals!.steps.first.value}'
+                        : 'N/A',
+                    Icons.directions_walk,
+                    Colors.teal,
+                  ),
+                  _buildVitalCard(
+                    'Calories Burned',
+                    _vitals!.caloriesBurned.isNotEmpty
+                        ? '${_vitals!.caloriesBurned.first.value.toStringAsFixed(1)} kcal'
+                        : 'N/A',
+                    Icons.local_fire_department,
+                    Colors.deepOrange,
+                  ),
+                  _buildVitalCard(
+                    'Active Minutes',
+                    _vitals!.activeMinutes.isNotEmpty
+                        ? '${_vitals!.activeMinutes.first.value} min'
+                        : 'N/A',
+                    Icons.directions_run,
+                    Colors.green,
+                  ),
                   const SizedBox(height: 20),
                   ElevatedButton.icon(
                     onPressed: _syncToServer,
@@ -158,13 +199,20 @@ class _DashboardPageState extends State<DashboardPage> {
                   icon: const Icon(Icons.refresh),
                   label: const Text('Fetch Local Vitals'),
                 ),
+                ElevatedButton.icon(
+                  onPressed: _writeMockData,
+                  icon: const Icon(Icons.edit_note),
+                  label: const Text('Insert Mock Vitals (Testing)'),
+                ),
                 if (_syncStatus.isNotEmpty) ...[
                   const SizedBox(height: 20),
                   Text(
                     _syncStatus,
                     textAlign: TextAlign.center,
                     style: TextStyle(
-                      color: _syncStatus.contains('success')
+                      color:
+                          _syncStatus.contains('success') ||
+                              _syncStatus.contains('Mock')
                           ? Colors.green
                           : Colors.red,
                       fontWeight: FontWeight.bold,

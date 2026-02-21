@@ -1,0 +1,395 @@
+On branch main
+Your branch is ahead of 'origin/main' by 10 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	deleted:    Cavista_Hackathon_Dangling_Pointers/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/GSD-STYLE.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/PROJECT_RULES.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/README.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/ATTRIBUTIONS.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/README.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/guidelines/Guidelines.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/index.html
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/package.json
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/postcss.config.mjs
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/App.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/BloodOxygenCard.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/BloodPressureCard.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ConnectionBanner.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/HeartRateCard.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/SleepCard.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/StepsCard.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/figma/ImageWithFallback.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/accordion.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/alert-dialog.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/alert.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/aspect-ratio.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/avatar.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/badge.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/breadcrumb.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/button.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/calendar.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/card.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/carousel.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/chart.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/checkbox.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/collapsible.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/command.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/context-menu.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/dialog.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/drawer.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/dropdown-menu.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/form.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/hover-card.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/input-otp.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/input.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/label.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/menubar.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/navigation-menu.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/pagination.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/popover.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/progress.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/radio-group.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/resizable.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/scroll-area.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/select.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/separator.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/sheet.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/sidebar.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/skeleton.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/slider.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/sonner.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/switch.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/table.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/tabs.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/textarea.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/toggle-group.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/toggle.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/tooltip.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/use-mobile.ts
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/app/components/ui/utils.ts
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/main.tsx
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/styles/fonts.css
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/styles/index.css
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/styles/tailwind.css
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/src/styles/theme.css
+	deleted:    Cavista_Hackathon_Dangling_Pointers/Wearable Vitals Dashboard/vite.config.ts
+	deleted:    Cavista_Hackathon_Dangling_Pointers/adapters/CLAUDE.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/adapters/GEMINI.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/adapters/GPT_OSS.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/docs/model-selection-playbook.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/docs/runbook.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/docs/token-optimization-guide.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/.metadata
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/README.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/analysis_options.yaml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/build.gradle.kts
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/debug/AndroidManifest.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/AndroidManifest.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/kotlin/com/cavista/healthguard_app/MainActivity.kt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/kotlin/com/example/healthguard_app/MainActivity.kt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/res/drawable-v21/launch_background.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/res/drawable/launch_background.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/res/values-night/styles.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/main/res/values/styles.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/app/src/profile/AndroidManifest.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/build.gradle.kts
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/gradle.properties
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/gradle/wrapper/gradle-wrapper.properties
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/android/settings.gradle.kts
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Flutter/AppFrameworkInfo.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Flutter/Debug.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Flutter/Release.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner.xcodeproj/project.pbxproj
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner.xcworkspace/contents.xcworkspacedata
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/AppDelegate.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Base.lproj/LaunchScreen.storyboard
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Base.lproj/Main.storyboard
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Info.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/Runner-Bridging-Header.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/Runner/SceneDelegate.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/ios/RunnerTests/RunnerTests.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/lib/main.dart
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/linux/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/linux/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/linux/flutter/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/linux/flutter/generated_plugin_registrant.cc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/linux/flutter/generated_plugin_registrant.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/linux/flutter/generated_plugins.cmake
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/linux/runner/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/linux/runner/main.cc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/linux/runner/my_application.cc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/linux/runner/my_application.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Flutter/Flutter-Debug.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Flutter/Flutter-Release.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Flutter/GeneratedPluginRegistrant.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner.xcodeproj/project.pbxproj
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner.xcworkspace/contents.xcworkspacedata
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/AppDelegate.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Base.lproj/MainMenu.xib
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Configs/AppInfo.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Configs/Debug.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Configs/Release.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Configs/Warnings.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/DebugProfile.entitlements
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Info.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/MainFlutterWindow.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/Runner/Release.entitlements
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/macos/RunnerTests/RunnerTests.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/pubspec.lock
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/pubspec.yaml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/test/widget_test.dart
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/web/favicon.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/web/icons/Icon-192.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/web/icons/Icon-512.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/web/icons/Icon-maskable-192.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/web/icons/Icon-maskable-512.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/web/index.html
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/web/manifest.json
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/flutter/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/flutter/generated_plugin_registrant.cc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/flutter/generated_plugin_registrant.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/flutter/generated_plugins.cmake
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/Runner.rc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/flutter_window.cpp
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/flutter_window.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/main.cpp
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/resource.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/resources/app_icon.ico
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/runner.exe.manifest
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/utils.cpp
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/utils.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/win32_window.cpp
+	deleted:    Cavista_Hackathon_Dangling_Pointers/healthguard_app/windows/runner/win32_window.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/.fvmrc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/.metadata
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/README.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/analysis_options.yaml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/build.gradle.kts
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/debug/AndroidManifest.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/AndroidManifest.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/kotlin/com/example/mobile/MainActivity.kt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/res/drawable-v21/launch_background.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/res/drawable/launch_background.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/res/mipmap-hdpi/ic_launcher.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/res/mipmap-mdpi/ic_launcher.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/res/values-night/styles.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/main/res/values/styles.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/app/src/profile/AndroidManifest.xml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/build.gradle.kts
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/gradle.properties
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/gradle/wrapper/gradle-wrapper.properties
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/android/settings.gradle.kts
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/devices.json
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Flutter/AppFrameworkInfo.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Flutter/Debug.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Flutter/Release.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner.xcodeproj/project.pbxproj
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner.xcworkspace/contents.xcworkspacedata
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/AppDelegate.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Base.lproj/LaunchScreen.storyboard
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Base.lproj/Main.storyboard
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Info.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/Runner-Bridging-Header.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/Runner/SceneDelegate.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/ios/RunnerTests/RunnerTests.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/lib/main.dart
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/linux/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/linux/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/linux/flutter/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/linux/flutter/generated_plugin_registrant.cc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/linux/flutter/generated_plugin_registrant.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/linux/flutter/generated_plugins.cmake
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/linux/runner/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/linux/runner/main.cc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/linux/runner/my_application.cc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/linux/runner/my_application.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Flutter/Flutter-Debug.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Flutter/Flutter-Release.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Flutter/GeneratedPluginRegistrant.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner.xcodeproj/project.pbxproj
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner.xcworkspace/contents.xcworkspacedata
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/AppDelegate.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Base.lproj/MainMenu.xib
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Configs/AppInfo.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Configs/Debug.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Configs/Release.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Configs/Warnings.xcconfig
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/DebugProfile.entitlements
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Info.plist
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/MainFlutterWindow.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/Runner/Release.entitlements
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/macos/RunnerTests/RunnerTests.swift
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/pubspec.lock
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/pubspec.yaml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/test/widget_test.dart
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/web/favicon.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/web/icons/Icon-192.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/web/icons/Icon-512.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/web/icons/Icon-maskable-192.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/web/icons/Icon-maskable-512.png
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/web/index.html
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/web/manifest.json
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/.gitignore
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/flutter/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/flutter/generated_plugin_registrant.cc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/flutter/generated_plugin_registrant.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/flutter/generated_plugins.cmake
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/CMakeLists.txt
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/Runner.rc
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/flutter_window.cpp
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/flutter_window.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/main.cpp
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/resource.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/resources/app_icon.ico
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/runner.exe.manifest
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/utils.cpp
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/utils.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/win32_window.cpp
+	deleted:    Cavista_Hackathon_Dangling_Pointers/mobile/windows/runner/win32_window.h
+	deleted:    Cavista_Hackathon_Dangling_Pointers/model_capabilities.yaml
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/search_repo.ps1
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/search_repo.sh
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/setup_search.ps1
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/setup_search.sh
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/validate-all.ps1
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/validate-all.sh
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/validate-skills.ps1
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/validate-skills.sh
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/validate-templates.ps1
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/validate-templates.sh
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/validate-workflows.ps1
+	deleted:    Cavista_Hackathon_Dangling_Pointers/scripts/validate-workflows.sh
+	modified:   healthguard_app/android/app/src/main/AndroidManifest.xml
+	modified:   healthguard_app/android/app/src/main/kotlin/com/example/mobile/MainActivity.kt
+	modified:   healthguard_app/lib/main.dart
+	modified:   healthguard_app/lib/models/user_vitals.dart
+	modified:   healthguard_app/lib/services/api_service.dart
+	modified:   healthguard_app/lib/services/health_service.dart
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	Wearable Vitals Dashboard/
+	healthguard_app/android/.kotlin/errors/errors-1771663685174.log
+	healthguard_app/android/.kotlin/errors/errors-1771663685178.log
+	healthguard_app/android/.kotlin/errors/errors-1771663950315.log
+	healthguard_app/android/.kotlin/errors/errors-1771663950318.log
+	healthguard_app/android/.kotlin/errors/errors-1771664172261.log
+	healthguard_app/android/.kotlin/errors/errors-1771664172263.log
+	healthguard_app/android/.kotlin/errors/errors-1771664374694.log
+	healthguard_app/android/.kotlin/errors/errors-1771664374698.log
+	healthguard_app/android/.kotlin/errors/errors-1771665307430.log
+	healthguard_app/android/.kotlin/errors/errors-1771665307433.log
+	healthguard_app/android/.kotlin/errors/errors-1771665421903.log
+	healthguard_app/android/.kotlin/errors/errors-1771665421907.log
+	healthguard_app/android/.kotlin/errors/errors-1771665656396.log
+	healthguard_app/android/.kotlin/errors/errors-1771665656404.log
+	healthguard_app/flutter_01.log
+	healthguard_app/logcat.txt
+	healthguard_app/logcat2.txt
+	healthguard_app/logcat3.txt
+	healthguard_app/logcat4.txt
+	healthguard_app/logcat_auth.txt
+	healthguard_app/test_enum.dart
+	status.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")

@@ -21,6 +21,13 @@ class ApiService {
         "sleep_minutes": vitals.sleepSessionsMinutes.isNotEmpty
             ? vitals.sleepSessionsMinutes.first.value
             : 0,
+        "steps": vitals.steps.isNotEmpty ? vitals.steps.first.value : 0,
+        "calories_burned": vitals.caloriesBurned.isNotEmpty
+            ? vitals.caloriesBurned.first.value
+            : 0.0,
+        "active_minutes": vitals.activeMinutes.isNotEmpty
+            ? vitals.activeMinutes.first.value
+            : 0,
       };
 
       final response = await http.post(
