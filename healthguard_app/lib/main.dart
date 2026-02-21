@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:mobile/services/health_service.dart';
+import 'package:mobile/services/api_service.dart';
+import 'package:mobile/models/user_vitals.dart';
 
 void main() {
   runApp(const MyApp());
@@ -11,73 +13,166 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: 'HealthGuard',
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        useMaterial3: true,
       ),
-      home: const MyHomePage(title: 'Health Connect Permissions'),
+      home: const DashboardPage(),
     );
   }
 }
 
-class MyHomePage extends StatefulWidget {
-  const MyHomePage({super.key, required this.title});
-  final String title;
+class DashboardPage extends StatefulWidget {
+  const DashboardPage({super.key});
 
   @override
-  State<MyHomePage> createState() => _MyHomePageState();
+  State<DashboardPage> createState() => _DashboardPageState();
 }
 
-class _MyHomePageState extends State<MyHomePage> {
+class _DashboardPageState extends State<DashboardPage> {
   final HealthService _healthService = HealthService();
-  bool? _hasPermissions;
+  final ApiService _apiService = ApiService();
 
-  Future<void> _requestPermissions() async {
+  UserVitals? _vitals;
+  bool _isLoading = false;
+  String _syncStatus = '';
+
+  Future<void> _fetchVitals() async {
+    setState(() {
+      _isLoading = true;
+      _syncStatus = '';
+    });
+
     final now = DateTime.now();
-    // Fetching vitals triggers the configure and requestAuthorization flow in health_service.
     final vitals = await _healthService.fetchAllVitals(
       startTime: now.subtract(const Duration(days: 1)),
       endTime: now,
     );
 
     setState(() {
-      _hasPermissions = vitals != null;
+      _vitals = vitals;
+      _isLoading = false;
+      if (vitals == null) {
+        _syncStatus = 'Failed to fetch or permissions denied.';
+      }
     });
+  }
+
+  Future<void> _syncToServer() async {
+    if (_vitals == null) return;
+
+    setState(() {
+      _isLoading = true;
+      _syncStatus = 'Syncing...';
+    });
+
+    final success = await _apiService.syncVitals(_vitals!);
+
+    setState(() {
+      _isLoading = false;
+      _syncStatus = success ? 'Synced successfully!' : 'Sync failed.';
+    });
+  }
+
+  Widget _buildVitalCard(
+    String title,
+    String value,
+    IconData icon,
+    Color color,
+  ) {
+    return Card(
+      elevation: 2,
+      margin: const EdgeInsets.symmetric(vertical: 8, horizontal: 16),
+      child: ListTile(
+        leading: Icon(icon, color: color, size: 32),
+        title: Text(title, style: const TextStyle(fontWeight: FontWeight.bold)),
+        trailing: Text(value, style: const TextStyle(fontSize: 18)),
+      ),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        title: const Text('Vitals Dashboard'),
         backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-        title: Text(widget.title),
       ),
-      body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            if (_hasPermissions == null)
-              const Text(
-                'Press the button to request Health Connect permissions.',
-              )
-            else if (_hasPermissions!)
-              const Text(
-                'Permissions Granted!',
-                style: TextStyle(color: Colors.green, fontSize: 18),
-              )
-            else
-              const Text(
-                'Permissions Denied.',
-                style: TextStyle(color: Colors.red, fontSize: 18),
-              ),
-            const SizedBox(height: 20),
-            ElevatedButton(
-              onPressed: _requestPermissions,
-              child: const Text('Authorize Health Connect'),
+      body: _isLoading
+          ? const Center(child: CircularProgressIndicator())
+          : ListView(
+              padding: const EdgeInsets.all(16.0),
+              children: [
+                if (_vitals != null) ...[
+                  _buildVitalCard(
+                    'Heart Rate',
+                    _vitals!.heartRates.isNotEmpty
+                        ? '${_vitals!.heartRates.first.value} bpm'
+                        : 'N/A',
+                    Icons.favorite,
+                    Colors.red,
+                  ),
+                  _buildVitalCard(
+                    'Blood Pressure',
+                    _vitals!.bloodPressures.isNotEmpty
+                        ? '${_vitals!.bloodPressures.first.systolic}/${_vitals!.bloodPressures.first.diastolic} mmHg'
+                        : 'N/A',
+                    Icons.favorite_border,
+                    Colors.blue,
+                  ),
+                  _buildVitalCard(
+                    'Blood Glucose',
+                    _vitals!.bloodGlucose.isNotEmpty
+                        ? '${_vitals!.bloodGlucose.first.value} mg/dL'
+                        : 'N/A',
+                    Icons.water_drop,
+                    Colors.orange,
+                  ),
+                  _buildVitalCard(
+                    'Sleep Duration',
+                    _vitals!.sleepSessionsMinutes.isNotEmpty
+                        ? '${_vitals!.sleepSessionsMinutes.first.value} min'
+                        : 'N/A',
+                    Icons.bedtime,
+                    Colors.purple,
+                  ),
+                  const SizedBox(height: 20),
+                  ElevatedButton.icon(
+                    onPressed: _syncToServer,
+                    icon: const Icon(Icons.cloud_upload),
+                    label: const Text('Sync with Server'),
+                  ),
+                ] else ...[
+                  const Padding(
+                    padding: EdgeInsets.all(32.0),
+                    child: Text(
+                      'No vitals data fetched yet. Please authorize Health Connect and fetch data.',
+                      textAlign: TextAlign.center,
+                    ),
+                  ),
+                ],
+                const SizedBox(height: 20),
+                ElevatedButton.icon(
+                  onPressed: _fetchVitals,
+                  icon: const Icon(Icons.refresh),
+                  label: const Text('Fetch Local Vitals'),
+                ),
+                if (_syncStatus.isNotEmpty) ...[
+                  const SizedBox(height: 20),
+                  Text(
+                    _syncStatus,
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      color: _syncStatus.contains('success')
+                          ? Colors.green
+                          : Colors.red,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ],
+              ],
             ),
-          ],
-        ),
-      ),
     );
   }
 }
