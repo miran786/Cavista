@@ -6,7 +6,7 @@
 To create an intelligent, AI-first health companion that shift health management from reactive to preventive. By integrating wearable data, advanced predictive modeling, and a virtual assistant, the platform empowers users and caregivers with real-time insights and proactive interventions to prevent cardiac and diabetic complications.
 
 ## Goals
-1. **Wearable Integration**: Modules to collect and process high-fidelity vitals (Heart Rate, BP, Blood Glucose, Sleep) from OS-level aggregators (Health Connect/HealthKit) and eventually direct wearable APIs.
+1. **Wearable Integration**: Modules to collect and process high-fidelity vitals (Heart Rate, BP, Blood Glucose, Sleep) primarily via **Health Connect** (Android), effectively bridging data from the **OnePlus Watch (OHealth app)** and other compatible devices.
 2. **Predictive Risk Modeling**: Advanced AI forecasting engine specifically targeting early detection and warning for cardiac events and diabetic complications.
 3. **Virtual Health Assistant**: Integrated chatbot/voice assistant for symptom triage, medication management, and appointment scheduling.
 4. **Smart Alert System**: real-time anomaly detection with automated escalation to caregivers or clinicians.

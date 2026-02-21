@@ -10,11 +10,12 @@ The system is an AI-first preventive health companion. It ingests data from wear
 graph TD
     A[Mobile App - Flutter] <-->|REST API| B[Backend Server - FastAPI]
     B <-->|SDK| C[Supabase - DB/Auth]
-    A -->|Health Package| D[Health Connect / HealthKit]
-    B -->|Inference| E[Predictive Risk Engine]
-    B <-->|LLM API| F[Virtual Health Assistant]
-    E -->|Triggers| G[Smart Alert Service]
-    G -->|Push/SMS| H[Caregivers/Clinicians]
+    D[OnePlus Watch / OHealth] -->|Sync| E[Health Connect]
+    E -->|Fetch| A
+    B -->|Inference| F[Predictive Risk Engine]
+    B <-->|LLM API| G[Virtual Health Assistant]
+    F -->|Triggers| H[Smart Alert Service]
+    H -->|Push/SMS| I[Caregivers/Clinicians]
 ```
 
 ## Components
