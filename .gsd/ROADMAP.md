@@ -13,34 +13,39 @@
 
 ## Phases
 
-### Phase 1: Foundation & Vitals Sync
+### Phase 1: Foundation & Vitals Sync (OnePlus/Health Connect)
 **Status**: ⬜ Not Started
-**Objective**: Build the core data pipeline.
+**Objective**: Build the core data pipeline connecting OHealth to the backend.
+**Requirements**: REQ-01, REQ-02
 **Tasks**:
 - Config Supabase Auth & RLS.
-- Implement `HealthService` with full permission cycle for all vitals.
-- Create multi-modal vital dashboards (charts/trends).
+- Implement `HealthService` to bridge OnePlus/OHealth data via Android Health Connect.
+- Build sync logic for all 4 primary vitals (HR, BP, Glucose, Sleep).
+- Create multi-modal vital dashboards (charts/trends) in Flutter.
 
-### Phase 2: AI Risk & Smart Alerts
+### Phase 2: Predictive Risk Modeling & Smart Alerts
 **Status**: ⬜ Not Started
-**Objective**: Transform data into predictions and alerts.
+**Objective**: Transform raw vitals into predictive insights and real-time warnings.
+**Requirements**: REQ-03, REQ-04
 **Tasks**:
-- Integrate Predictive Risk engine (Target: Cardiac variability, Glucose trends).
-- Build the Notification/Escalation worker for caregiver alerts.
-- Design the anomaly detection threshold system.
+- Integrate Predictive Risk engine (Target: Forecasting cardiac variability and diabetic glucose trends).
+- Design the anomaly detection threshold system based on historical user baselines.
+- Build the Notification/Escalation worker for immediate caregiver/clinician alerts.
 
 ### Phase 3: Virtual Health Assistant
 **Status**: ⬜ Not Started
-**Objective**: Provide an interactive interface for users.
+**Objective**: Provide an interactive, AI-driven interface for users.
+**Requirements**: REQ-05
 **Tasks**:
-- Deploy Assistant backend (LLM integration).
-- Implement Symptom Triage conversational flow.
-- Build Medication Tracker & Appointment Scheduler modules.
+- Deploy Assistant backend (LLM integration: OpenAI/Gemini/Local LLM).
+- Implement Symptom Triage conversational flow (Rule-guarded LLM).
+- Build Medication Tracker & Appointment Scheduler conversational modules.
 
 ### Phase 4: Coaching & Personalization
 **Status**: ⬜ Not Started
-**Objective**: Deliver proactive lifestyle interventions.
+**Objective**: Deliver proactive, continuous lifestyle interventions.
+**Requirements**: REQ-06
 **Tasks**:
-- Implement the Lifestyle Coaching engine (Rules-based + Generative AI).
-- Create automated dietary recommendation logic based on vitals.
-- Final integration and performance optimization.
+- Implement the Lifestyle Coaching engine.
+- Create automated dietary and exercise recommendation logic driven by real-time vitals and AI predictions.
+- Final integration, UI/UX polish, and end-to-end performance optimization.
