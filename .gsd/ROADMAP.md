@@ -1,45 +1,46 @@
 # ROADMAP.md
 
 > **Current Phase**: Not started
-> **Milestone**: v1.0 (MVP)
+> **Milestone**: v1.0 (Advanced Health Sync)
+> **Milestone**: v2.0 (AI-Driven Prediction & Coaching)
 
 ## Must-Haves (from SPEC)
-- [ ] Secure User Authentication (Supabase).
-- [ ] Real-time Vitals Sync from Health Connect/HealthKit.
-- [ ] Backend API for Vitals Storage & Retrieval.
-- [ ] Basic AI Trend Analysis (Heuristic or ML-based).
-- [ ] Vitals History & Visualization Dashboard.
+- [ ] Multi-Vital Wearable Sync (HR, BP, Glucose, Sleep).
+- [ ] Predictive Risk Module for Cardiac/Diabetes alerts.
+- [ ] Virtual Health Assistant (LLM-based) for triage & reminders.
+- [ ] Smart Alert system for caregivers.
+- [ ] Personalized Diet & Lifestyle Coaching engine.
 
 ## Phases
 
-### Phase 1: Foundation & Auth
+### Phase 1: Foundation & Vitals Sync
 **Status**: ⬜ Not Started
-**Objective**: Establish secure authentication and basic backend infrastructure.
+**Objective**: Build the core data pipeline.
 **Tasks**:
-- Configure Supabase Auth.
-- Implement Login/Signup screens in Flutter.
-- Set up Backend middleware for Auth verification.
+- Config Supabase Auth & RLS.
+- Implement `HealthService` with full permission cycle for all vitals.
+- Create multi-modal vital dashboards (charts/trends).
 
-### Phase 2: Vitals Sync & Storage
+### Phase 2: AI Risk & Smart Alerts
 **Status**: ⬜ Not Started
-**Objective**: Build the data pipeline from mobile sensors to the database.
+**Objective**: Transform data into predictions and alerts.
 **Tasks**:
-- Implement `HealthService` permissions handling.
-- Build background sync for vitals (Heart Rate, BP).
-- Create Backend endpoints for batch vital uploads.
+- Integrate Predictive Risk engine (Target: Cardiac variability, Glucose trends).
+- Build the Notification/Escalation worker for caregiver alerts.
+- Design the anomaly detection threshold system.
 
-### Phase 3: AI Analysis Layer
+### Phase 3: Virtual Health Assistant
 **Status**: ⬜ Not Started
-**Objective**: Implement the "AI-Driven" core of the application.
+**Objective**: Provide an interactive interface for users.
 **Tasks**:
-- Create an analysis engine to identify trends (e.g., rising resting heart rate).
-- Implement personalized alert generation.
-- Integrate a basic LLM or heuristic model for "Health Tips".
+- Deploy Assistant backend (LLM integration).
+- Implement Symptom Triage conversational flow.
+- Build Medication Tracker & Appointment Scheduler modules.
 
-### Phase 4: visualization & Polish
+### Phase 4: Coaching & Personalization
 **Status**: ⬜ Not Started
-**Objective**: Deliver a premium user experience for health tracking.
+**Objective**: Deliver proactive lifestyle interventions.
 **Tasks**:
-- Build a chart-based dashboard for vitals.
-- Implement push notifications for health alerts.
-- Final UI/UX polish and bug fixes.
+- Implement the Lifestyle Coaching engine (Rules-based + Generative AI).
+- Create automated dietary recommendation logic based on vitals.
+- Final integration and performance optimization.

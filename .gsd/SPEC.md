@@ -1,31 +1,33 @@
 # SPEC.md — Project Specification
 
-> **Status**: `DRAFT` (Pending user approval)
+> **Status**: `FINALIZED` (Incorporating expanded scope)
 
 ## Vision
-To create an intelligent health companion that empowers users to take proactive control of their well-being. By leveraging mobile health data (Heart Rate, Blood Pressure, Blood Glucose) and AI-driven analysis, the app provides real-time monitoring and preventive insights to reduce the risk of chronic health conditions.
+To create an intelligent, AI-first health companion that shift health management from reactive to preventive. By integrating wearable data, advanced predictive modeling, and a virtual assistant, the platform empowers users and caregivers with real-time insights and proactive interventions to prevent cardiac and diabetic complications.
 
 ## Goals
-1. **Seamless Data Integration**: Automate the collection of health vitals from Health Connect (Android) and HealthKit (iOS) via the Flutter app.
-2. **AI-Driven Risk Analysis**: Implement an AI layer to analyze trends in vitals (e.g., identifying early signs of hypertension or glycemic variability).
-3. **Actionable Insights**: Provide users with personalized, preventive recommendations based on their health data trends.
-4. **Secure Cloud Persistence**: Ensure all health data is securely stored and managed via Supabase with proper user authentication.
+1. **Wearable Integration**: Modules to collect and process high-fidelity vitals (Heart Rate, BP, Blood Glucose, Sleep) from OS-level aggregators (Health Connect/HealthKit) and eventually direct wearable APIs.
+2. **Predictive Risk Modeling**: Advanced AI forecasting engine specifically targeting early detection and warning for cardiac events and diabetic complications.
+3. **Virtual Health Assistant**: Integrated chatbot/voice assistant for symptom triage, medication management, and appointment scheduling.
+4. **Smart Alert System**: real-time anomaly detection with automated escalation to caregivers or clinicians.
+5. **Personalized Health Coaching**: AI-generated diet and lifestyle plans tailored to the user's real-time vitals and medical history.
+6. **Secure Data Persistence**: Robust Cloud infra via Supabase with enterprise-grade security for health data.
 
 ## Non-Goals (Out of Scope)
-- **Medical Diagnosis**: The app is for companion/preventive purposes only and will not provide formal medical diagnoses.
-- **Emergency Response**: Not intended as a life-saving device for acute emergencies.
-- **Third-Party Wearable Hardware**: The initial version will rely on standard OS-level health aggregators (Health Connect/HealthKit) rather than direct Bluetooth pairing with specific devices.
+- **Direct Medical Treatment**: The app will not prescribe medication or replace licensed clinical judgment.
+- **Hardware Manufacturing**: The project focuses on the software layer and integration with existing third-party wearables.
 
 ## Users
-- **Health-Conscious Individuals**: People who want to track their fitness and health trends over time.
-- **At-Risk Patients**: Individuals with pre-existing conditions (like early-stage hypertension or pre-diabetes) who need a simple way to monitor daily vitals.
+- **Patients with Chronic Conditions**: Individuals managing hypertension or diabetes.
+- **Health-Conscious Users**: People interested in long-term preventive health.
+- **Caregivers & Clinicians**: Authorized individuals receiving alerts and monitoring patient progress.
 
 ## Constraints
-- **Technical**: Must use Flutter for cross-platform mobile and FastAPI for the backend.
-- **Platform**: Initial support focused on Android and iOS.
-- **Privacy**: Must handle sensitive health data with high security (Supabase Auth/RLS).
+- **Technical**: Flutter (Frontend), FastAPI (Backend), Supabase (Storage/Auth), Large Language Models (Virtual Assistant/Coaching).
+- **Compliance**: Alignment with health data privacy standards (GDPA/HIPAA-ready).
 
 ## Success Criteria
-- [ ] Successful sync of Heart Rate and Blood Pressure data from mobile to Supabase.
-- [ ] AI module generates at least one accurate "health trend alert" based on historical data.
-- [ ] User dashboard displays chronological vitals with trend visualization.
+- [ ] Successful cross-platform vitals sync for all 4 primary types (HR, BP, Glucose, Sleep).
+- [ ] AI model achieves validated "At-Risk" prediction for synthetic/historical datasets.
+- [ ] Virtual assistant successfully processes symptom triage logic flow.
+- [ ] Alert system delivers sub-5s notifications to designated caregivers upon detected anomaly.
