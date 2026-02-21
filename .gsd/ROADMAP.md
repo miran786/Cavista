@@ -14,7 +14,7 @@
 ## Phases
 
 ### Phase 1: Foundation & Vitals Sync (OnePlus/Health Connect)
-**Status**: ⬜ Not Started
+**Status**: ✅ Complete
 **Objective**: Build the core data pipeline connecting OHealth to the backend.
 **Requirements**: REQ-01, REQ-02
 **Tasks**:
